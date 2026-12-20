@@ -154,7 +154,7 @@ The file format is documented in [FORMAT.md](FORMAT.md).
 
 ## 🔒 Privacy
 
-- The only permission is `storage`, to keep your recordings in your own browser.
+- Permissions: `storage` keeps your recordings in your own browser, `sidePanel` allows the side panel, and site access lets it click on the sites you choose. Full [privacy policy](PRIVACY.md).
 - Nothing is ever sent anywhere: no analytics, no servers, no account.
 - Password fields are never recorded.
 - Imported files can only open normal `http(s)` pages. They can't run code in your tabs.
