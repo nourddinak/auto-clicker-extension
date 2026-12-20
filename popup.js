@@ -157,6 +157,8 @@ chrome.commands.getAll(cmds => {
 let windowId;
 chrome.windows?.getCurrent(w => { windowId = w.id; });
 $('side').onclick = () => {
+  // Firefox calls it the sidebar
+  if (globalThis.browser?.sidebarAction?.open) return browser.sidebarAction.open().then(done, e => status(`Couldn’t open the sidebar: ${e.message}`, true));
   // sidePanel.open must run straight from the click, so the window id is looked up in advance
   if (!chrome.sidePanel?.open) return status('This browser has no side panel (needs Chrome 116 or newer).', true);
   chrome.sidePanel.open({ windowId }).then(done, e => status(`Couldn’t open the side panel: ${e.message}`, true));

@@ -87,13 +87,15 @@ so it still works when menus open late, buttons move or the page reloads.
 
 ## 📦 Install
 
-Works in **Chrome, Edge, Brave, Opera, Vivaldi** and other Chromium browsers.
+Works in **Chrome, Edge, Brave, Opera, Vivaldi**, other Chromium browsers, and **Firefox 140+**.
 
 **From a release (easiest)**
 1. Download `click-recorder-vX.Y.Z.zip` from the [latest release](https://github.com/nourddinak/auto-clicker-extension/releases/latest) and unzip it.
 2. Open `chrome://extensions` (Edge: `edge://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the unzipped folder.
 4. Pin the red icon to the toolbar, and reload the tabs you want to use it on.
+
+**Firefox:** download `click-recorder-firefox-vX.Y.Z.zip` instead, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on…** and pick the zip. Firefox removes temporary add-ons when it closes, until the add-on is on Firefox Add-ons. In Firefox the ◧ button opens the sidebar.
 
 **From source**
 ```bash
@@ -193,7 +195,7 @@ Chrome's **Energy Saver** or **Memory Saver** can still pause or unload tabs you
 <details>
 <summary><b>Does it work in Firefox or Safari?</b></summary>
 
-Not yet. Help porting it is welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Firefox 140 or newer: yes, use the `firefox` zip from the release. Safari: not yet. Help porting it is welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 </details>
 
 <details>

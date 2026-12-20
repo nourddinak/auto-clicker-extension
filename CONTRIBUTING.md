@@ -37,7 +37,8 @@ The translated READMEs are generated. Edit the text in `scripts/build_readmes.py
 
 ## Other scripts
 - `python scripts/make_icons.py`: redraws the icons (needs Pillow).
-- `python scripts/build_zip.py`: builds `dist/click-recorder-v<version>.zip`.
+- `python scripts/build_zip.py`: builds `dist/click-recorder-v<version>.zip` (Chrome, Edge) and `dist/click-recorder-firefox-v<version>.zip`.
+  The Firefox manifest is made from `manifest.json` by `firefox()` in that script. Check it with `npx web-ext lint`.
 
 ## Pull requests
 - Keep changes focused, and say how you tested them.

@@ -2,6 +2,7 @@
 
 ## 1.0.1 (2026-12-20)
 
+- Firefox version (140+): `click-recorder-firefox-v1.0.1.zip`. The ◧ button opens Firefox's sidebar.
 - The AI features (copyable instructions and the MCP server) are now labelled beta.
 - The on-page bar can be dragged anywhere; its spot is remembered on every site. Double-click it to put it back.
 

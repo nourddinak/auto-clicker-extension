@@ -95,3 +95,15 @@ Record the user's clicks, typing and page changes in the browser, and play them 
 
 ## Distribution tab
 Visibility: Public · Regions: All regions · Free
+
+---
+
+# Microsoft Edge Add-ons
+https://partner.microsoft.com/dashboard/microsoftedge (free account). Upload the same Chrome zip, and reuse the text, images and privacy answers above.
+
+# Firefox Add-ons
+https://addons.mozilla.org/developers/ (free account). Upload `click-recorder-firefox-v1.0.1.zip`.
+- Name, summary and description: the same as above. Category: Other.
+- License: MIT. Privacy policy: paste the text of `PRIVACY.md`.
+- Source code: not needed, the code is not minified or bundled.
+- Notes to reviewer: `Open source: https://github.com/nourddinak/auto-clicker-extension. No build step; the zip is the source files. main.js runs in the page world only to auto-accept alert/confirm while the user's own recording plays back.`
