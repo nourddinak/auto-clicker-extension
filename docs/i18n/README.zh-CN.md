@@ -24,7 +24,7 @@
 - 页面上的状态栏带有停止按钮，也可以使用快捷键 `Alt+Shift+R` 和 `Alt+Shift+P`。
 - 循环（指定次数或无限）、速度、固定间隔、随机“拟人”时间、倒计时、时间限制。
 - 步骤编辑器、命名的配置文件，以及 .json 文件导入 / 导出。
-- 任何 AI 都能为你编写录制脚本，MCP 服务器还能让 AI 应用直接生成文件。
+- **Beta** · 任何 AI 都能为你编写录制脚本，MCP 服务器还能让 AI 应用直接生成文件。
 - 隐私：无需账号、无追踪、不发送任何网络请求，从不记录密码。
 - 可在侧边栏中打开，并能在后台标签页和最小化的窗口中继续回放。
 
@@ -42,9 +42,9 @@
 3. 点击 **▶ Play**（或按 `Alt+Shift+P`）。随时可用 **■ Stop** 或 Esc 停止。
 4. 在 **Profiles** 中保存以便以后使用。
 
-## 让 AI 编写录制
+## 让 AI 编写录制 (beta)
 
-弹窗 → **AI** → **Copy AI instructions**，粘贴给任意 AI 并描述任务。把它的回答保存为 .json 文件，然后在 **Profiles** 中导入。开发者也可以连接 MCP 服务器：见[英文 README](../../README.md#-let-an-ai-write-a-recording)。
+弹窗 → **AI** → **Copy AI instructions**，粘贴给任意 AI 并描述任务。把它的回答保存为 .json 文件，然后在 **Profiles** 中导入。开发者也可以连接 MCP 服务器：见[英文 README](../../README.md#-let-an-ai-write-a-recording-beta)。
 
 ## 隐私
 

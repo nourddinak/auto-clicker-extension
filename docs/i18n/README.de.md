@@ -24,7 +24,7 @@ Nimm auf, was du im Browser machst, und spiel es wieder ab: Klicks, Eingaben, Me
 - Leiste auf der Seite mit Stopp-Knopf, dazu die Tastenkürzel `Alt+Shift+R` und `Alt+Shift+P`.
 - Schleifen (N-mal oder endlos), Geschwindigkeit, fester Abstand, zufälliges „menschliches“ Timing, Countdown, Zeitlimit.
 - Schritt-Editor, benannte Profile, Export / Import als .json-Dateien.
-- Jede KI kann dir eine Aufnahme schreiben, und ein MCP-Server lässt KI-Apps die Datei direkt erstellen.
+- **Beta** · Jede KI kann dir eine Aufnahme schreiben, und ein MCP-Server lässt KI-Apps die Datei direkt erstellen.
 - Privat: kein Konto, kein Tracking, keine Netzwerkanfragen, Passwörter werden nie aufgenommen.
 - Öffnet sich in der Seitenleiste und spielt in Hintergrund-Tabs und minimierten Fenstern weiter.
 
@@ -42,9 +42,9 @@ Nimm auf, was du im Browser machst, und spiel es wieder ab: Klicks, Eingaben, Me
 3. Drücke **▶ Play** (oder `Alt+Shift+P`). Jederzeit stoppen mit **■ Stop** oder Esc.
 4. Speichere es unter **Profiles**, um es zu behalten.
 
-## Lass eine KI die Aufnahme schreiben
+## Lass eine KI die Aufnahme schreiben (beta)
 
-Popup → **AI** → **Copy AI instructions**, in eine beliebige KI einfügen und die Aufgabe beschreiben. Speichere die Antwort als .json-Datei und importiere sie unter **Profiles**. Entwickler können stattdessen den MCP-Server anbinden: siehe [englische README](../../README.md#-let-an-ai-write-a-recording).
+Popup → **AI** → **Copy AI instructions**, in eine beliebige KI einfügen und die Aufgabe beschreiben. Speichere die Antwort als .json-Datei und importiere sie unter **Profiles**. Entwickler können stattdessen den MCP-Server anbinden: siehe [englische README](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Datenschutz
 

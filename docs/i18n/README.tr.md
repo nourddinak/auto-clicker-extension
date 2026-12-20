@@ -24,7 +24,7 @@ Tarayıcıda yaptıklarını kaydet ve tekrar oynat: tıklamalar, yazma, menüle
 - Sayfada Durdur düğmeli bir çubuk, ayrıca `Alt+Shift+R` ve `Alt+Shift+P` kısayolları.
 - Döngü (N kez ya da sonsuz), hız, sabit aralık, rastgele “insansı” zamanlama, geri sayım, süre sınırı.
 - Adım düzenleyici, adlandırılmış profiller, .json dosyası olarak dışa / içe aktarma.
-- Herhangi bir yapay zekâ senin için kayıt yazabilir; MCP sunucusu sayesinde yapay zekâ uygulamaları dosyayı kendisi oluşturur.
+- **Beta** · Herhangi bir yapay zekâ senin için kayıt yazabilir; MCP sunucusu sayesinde yapay zekâ uygulamaları dosyayı kendisi oluşturur.
 - Gizli: hesap yok, izleme yok, ağ isteği yok, şifreler asla kaydedilmez.
 - Yan panelde açılır; arka plandaki sekmelerde ve küçültülmüş pencerelerde de oynatmaya devam eder.
 
@@ -42,9 +42,9 @@ Tarayıcıda yaptıklarını kaydet ve tekrar oynat: tıklamalar, yazma, menüle
 3. **▶ Play**'e (ya da `Alt+Shift+P`) bas. İstediğin an **■ Stop** ya da Esc ile durdur.
 4. Saklamak için **Profiles** altında kaydet.
 
-## Kaydı yapay zekâya yazdır
+## Kaydı yapay zekâya yazdır (beta)
 
-Açılır pencere → **AI** → **Copy AI instructions**, talimatları herhangi bir yapay zekâya yapıştır ve görevi anlat. Cevabı .json dosyası olarak kaydet ve **Profiles**'tan içe aktar. Geliştiriciler MCP sunucusunu da bağlayabilir: [İngilizce README](../../README.md#-let-an-ai-write-a-recording).
+Açılır pencere → **AI** → **Copy AI instructions**, talimatları herhangi bir yapay zekâya yapıştır ve görevi anlat. Cevabı .json dosyası olarak kaydet ve **Profiles**'tan içe aktar. Geliştiriciler MCP sunucusunu da bağlayabilir: [İngilizce README](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Gizlilik
 

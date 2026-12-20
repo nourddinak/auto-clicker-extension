@@ -24,7 +24,7 @@ Nagrywaj to, co robisz w przeglądarce, i odtwarzaj: kliknięcia, pisanie, menu,
 - Pasek na stronie z przyciskiem Stop oraz skróty `Alt+Shift+R` i `Alt+Shift+P`.
 - Pętle (N razy lub bez końca), prędkość, stały odstęp, losowe „ludzkie” opóźnienia, odliczanie, limit czasu.
 - Edytor kroków, nazwane profile, eksport / import plików .json.
-- Każda AI może napisać nagranie za Ciebie, a serwer MCP pozwala aplikacjom AI samodzielnie tworzyć plik.
+- **Beta** · Każda AI może napisać nagranie za Ciebie, a serwer MCP pozwala aplikacjom AI samodzielnie tworzyć plik.
 - Prywatność: bez konta, bez śledzenia, bez żądań sieciowych, hasła nigdy nie są nagrywane.
 - Otwiera się w panelu bocznym i odtwarza dalej w kartach w tle oraz w zminimalizowanych oknach.
 
@@ -42,9 +42,9 @@ Nagrywaj to, co robisz w przeglądarce, i odtwarzaj: kliknięcia, pisanie, menu,
 3. Naciśnij **▶ Play** (lub `Alt+Shift+P`). Zatrzymaj w dowolnej chwili przyciskiem **■ Stop** lub Esc.
 4. Zapisz w **Profiles**, aby go zachować.
 
-## Niech AI napisze nagranie
+## Niech AI napisze nagranie (beta)
 
-Okienko → **AI** → **Copy AI instructions**, wklej do dowolnej AI i opisz zadanie. Zapisz odpowiedź jako plik .json i zaimportuj w **Profiles**. Programiści mogą podłączyć serwer MCP: zobacz [README po angielsku](../../README.md#-let-an-ai-write-a-recording).
+Okienko → **AI** → **Copy AI instructions**, wklej do dowolnej AI i opisz zadanie. Zapisz odpowiedź jako plik .json i zaimportuj w **Profiles**. Programiści mogą podłączyć serwer MCP: zobacz [README po angielsku](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Prywatność
 

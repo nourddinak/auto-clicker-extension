@@ -24,7 +24,7 @@ Neem op wat je in de browser doet en speel het opnieuw af: klikken, typen, menu�
 - Balk op de pagina met een stopknop, plus de sneltoetsen `Alt+Shift+R` en `Alt+Shift+P`.
 - Herhalen (N keer of eindeloos), snelheid, vaste pauze, willekeurige ‘menselijke’ timing, aftellen, tijdslimiet.
 - Stappeneditor, profielen met een naam, exporteren / importeren als .json-bestanden.
-- Elke AI kan een opname voor je schrijven, en met een MCP-server maken AI-apps het bestand zelf.
+- **Beta** · Elke AI kan een opname voor je schrijven, en met een MCP-server maken AI-apps het bestand zelf.
 - Privé: geen account, geen tracking, geen netwerkverzoeken, wachtwoorden worden nooit opgenomen.
 - Opent in het zijpaneel en speelt door in achtergrondtabbladen en geminimaliseerde vensters.
 
@@ -42,9 +42,9 @@ Neem op wat je in de browser doet en speel het opnieuw af: klikken, typen, menu�
 3. Druk op **▶ Play** (of `Alt+Shift+P`). Stop wanneer je wilt met **■ Stop** of Esc.
 4. Sla het op onder **Profiles** om het te bewaren.
 
-## Laat een AI de opname schrijven
+## Laat een AI de opname schrijven (beta)
 
-Pop-up → **AI** → **Copy AI instructions**, plak ze in een AI naar keuze en beschrijf de taak. Sla het antwoord op als .json-bestand en importeer het onder **Profiles**. Ontwikkelaars kunnen de MCP-server koppelen: zie de [Engelse README](../../README.md#-let-an-ai-write-a-recording).
+Pop-up → **AI** → **Copy AI instructions**, plak ze in een AI naar keuze en beschrijf de taak. Sla het antwoord op als .json-bestand en importeer het onder **Profiles**. Ontwikkelaars kunnen de MCP-server koppelen: zie de [Engelse README](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Privacy
 

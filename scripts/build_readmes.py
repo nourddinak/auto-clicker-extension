@@ -10,7 +10,7 @@ OUT = ROOT / "docs" / "i18n"
 LINKS = {
     "R": "https://github.com/nourddinak/auto-clicker-extension/releases/latest",
     "EN": "../../README.md",
-    "EN_AI": "../../README.md#-let-an-ai-write-a-recording",
+    "EN_AI": "../../README.md#-let-an-ai-write-a-recording-beta",
     "ext": "`chrome://extensions`",
     "rk": "`Alt+Shift+R`",
     "pk": "`Alt+Shift+P`",
@@ -691,6 +691,8 @@ EXTRA = {
     "sw": "Hufunguka kwenye paneli ya pembeni, na huendelea kucheza kwenye vichupo vya nyuma na madirisha yaliyopunguzwa.",
 }
 
+AI_FEATURE = 6  # index of the AI line in each language's feature list: marked (beta)
+
 TEMPLATE = """<div align="center">
 
 <img src="../../icons/icon128.png" width="96" alt="Click Recorder">
@@ -721,7 +723,7 @@ TEMPLATE = """<div align="center">
 
 {use}
 
-## {ai_h}
+## {ai_h} (beta)
 
 {ai}
 
@@ -745,7 +747,7 @@ def build():
             f"**{name}**" if c == code else f"[{name}](README.{c}.md)" for c, (name, _, _) in TEXTS.items()])
         page = TEMPLATE.format(
             tagline=t["tagline"], menu=menu, dir="rtl" if rtl else "ltr", note=fill(t["note"]),
-            features_h=t["features_h"], features="\n".join(f"- {fill(x)}" for x in t["f"] + [EXTRA[code]]),
+            features_h=t["features_h"], features="\n".join("- " + ("**Beta** · " if n == AI_FEATURE else "") + fill(x) for n, x in enumerate(t["f"] + [EXTRA[code]])),
             install_h=t["install_h"], install="\n".join(f"{n}. {fill(x)}" for n, x in enumerate(t["i"], 1)),
             use_h=t["use_h"], use="\n".join(f"{n}. {fill(x)}" for n, x in enumerate(t["u"], 1)),
             ai_h=t["ai_h"], ai=fill(t["ai"]), privacy_h=t["privacy_h"], privacy=fill(t["privacy"]),

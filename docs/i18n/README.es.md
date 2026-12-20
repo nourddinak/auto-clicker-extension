@@ -24,7 +24,7 @@ Graba lo que haces en el navegador y reprodúcelo: clics, escritura, menús, ven
 - Barra en la página con botón de parar, además de los atajos `Alt+Shift+R` y `Alt+Shift+P`.
 - Bucles (N veces o infinito), velocidad, intervalo fijo, tiempos aleatorios «humanos», cuenta atrás y límite de tiempo.
 - Editor de pasos, perfiles con nombre y exportar / importar archivos .json.
-- Cualquier IA puede escribir una grabación por ti, y un servidor MCP permite que las apps de IA creen el archivo directamente.
+- **Beta** · Cualquier IA puede escribir una grabación por ti, y un servidor MCP permite que las apps de IA creen el archivo directamente.
 - Privado: sin cuenta, sin rastreo, sin peticiones de red y nunca graba contraseñas.
 - Se abre en el panel lateral y sigue reproduciendo en pestañas en segundo plano y ventanas minimizadas.
 
@@ -42,9 +42,9 @@ Graba lo que haces en el navegador y reprodúcelo: clics, escritura, menús, ven
 3. Pulsa **▶ Play** (o `Alt+Shift+P`). Detén cuando quieras con **■ Stop** o Esc.
 4. Guárdalo en **Profiles** para conservarlo.
 
-## Deja que una IA escriba la grabación
+## Deja que una IA escriba la grabación (beta)
 
-Ventana → **AI** → **Copy AI instructions**, pégalas en cualquier IA y describe la tarea. Guarda su respuesta como archivo .json e impórtalo en **Profiles**. Los desarrolladores pueden conectar el servidor MCP: consulta el [README en inglés](../../README.md#-let-an-ai-write-a-recording).
+Ventana → **AI** → **Copy AI instructions**, pégalas en cualquier IA y describe la tarea. Guarda su respuesta como archivo .json e impórtalo en **Profiles**. Los desarrolladores pueden conectar el servidor MCP: consulta el [README en inglés](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Privacidad
 

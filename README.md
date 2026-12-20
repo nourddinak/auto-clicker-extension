@@ -10,7 +10,7 @@ with the timing you used. Free, open source and private.
 [![License: MIT](https://img.shields.io/badge/license-MIT-e5484d.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/nourddinak/auto-clicker-extension?color=2fa46b)](https://github.com/nourddinak/auto-clicker-extension/releases/latest)
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-4d8ef7.svg)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
-[![MCP server](https://img.shields.io/badge/AI-MCP%20server-8e4ec6.svg)](#-let-an-ai-write-a-recording)
+[![MCP server](https://img.shields.io/badge/AI%20(beta)-MCP%20server-8e4ec6.svg)](#-let-an-ai-write-a-recording-beta)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2fa46b.svg)](CONTRIBUTING.md)
 [![Stars](https://img.shields.io/github/stars/nourddinak/auto-clicker-extension?style=social)](https://github.com/nourddinak/auto-clicker-extension/stargazers)
 
@@ -48,7 +48,7 @@ with the timing you used. Free, open source and private.
 - [Features](#-features)
 - [Install](#-install)
 - [How to use it](#-how-to-use-it)
-- [Let an AI write a recording](#-let-an-ai-write-a-recording)
+- [Let an AI write a recording (beta)](#-let-an-ai-write-a-recording-beta)
 - [Privacy](#-privacy)
 - [FAQ](#-faq)
 - [Contributing](#-contributing)
@@ -67,13 +67,13 @@ so it still works when menus open late, buttons move or the page reloads.
 | 🎥 **Records everything** | Clicks, double-clicks, right-clicks, typing, dropdowns and page changes, with your real timing. |
 | 🧠 **Survives real websites** | Waits for menus and dialogs to appear and finds buttons by their text, even when the page changes. |
 | 🌍 **Works across pages** | Recording and playback keep going after a reload or a jump to another site. |
-| ⏹️ **On-page Stop button** | A small bar shows what's happening, with a Stop button. Hotkeys work too: `Alt+Shift+R` / `Alt+Shift+P`. |
+| ⏹️ **On-page Stop button** | A small bar shows what's happening, with a Stop button. Drag it anywhere so it never covers what you need (double-click puts it back). Hotkeys work too: `Alt+Shift+R` / `Alt+Shift+P`. |
 | 🪟 **Side panel** | Open it in Chrome's side panel so it stays visible while you work. |
 | 💤 **Works in the background** | Keeps playing at full speed in a background tab or a minimized window. |
 | 🔁 **Loops & timing** | Repeat N times or forever, change speed, use a fixed gap, add random "human" timing, countdown, time limit. |
 | ✏️ **Step editor** | See every step, change its wait or remove it. |
 | 💾 **Profiles** | Save recordings by name, load them later, export and import them as `.json` files. |
-| 🤖 **AI-ready** | Any AI can write a recording for you, and there's an [MCP server](#-let-an-ai-write-a-recording) that writes the file itself. |
+| 🤖 **AI-ready** <sup>beta</sup> | Any AI can write a recording for you, and there's an [MCP server](#-let-an-ai-write-a-recording-beta) that writes the file itself. |
 | ✅ **Handles confirm boxes** | The browser's own alert / confirm boxes are answered during playback, so nothing gets stuck. |
 | 🔒 **Private** | No account, no tracking, no network requests. Passwords are never recorded. |
 
@@ -114,7 +114,10 @@ Tip: press **◧** at the top of the popup to keep Click Recorder open in the si
 
 Change the hotkeys at `chrome://extensions/shortcuts`. If the popup says **Set hotkeys**, another extension already uses those keys: pick different ones there.
 
-## 🤖 Let an AI write a recording
+## 🤖 Let an AI write a recording (beta)
+
+> [!NOTE]
+> **Beta.** This is new and still improving. An AI can't see the page, so it guesses button names: check the steps it writes before you press Play.
 
 You can describe a task in plain words and get a file to import.
 

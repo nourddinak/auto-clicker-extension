@@ -24,7 +24,7 @@ Rekam apa yang kamu lakukan di browser lalu putar ulang: klik, ketikan, menu, po
 - Bilah di halaman dengan tombol Stop, plus pintasan `Alt+Shift+R` dan `Alt+Shift+P`.
 - Pengulangan (N kali atau tanpa henti), kecepatan, jeda tetap, waktu acak seperti manusia, hitung mundur, batas waktu.
 - Editor langkah, profil bernama, serta ekspor / impor file .json.
-- AI apa pun bisa menulis rekaman untukmu, dan server MCP memungkinkan aplikasi AI membuat filenya langsung.
+- **Beta** · AI apa pun bisa menulis rekaman untukmu, dan server MCP memungkinkan aplikasi AI membuat filenya langsung.
 - Privat: tanpa akun, tanpa pelacakan, tanpa permintaan jaringan, kata sandi tidak pernah direkam.
 - Bisa dibuka di panel samping, dan tetap berjalan di tab latar belakang maupun jendela yang diperkecil.
 
@@ -42,9 +42,9 @@ Rekam apa yang kamu lakukan di browser lalu putar ulang: klik, ketikan, menu, po
 3. Tekan **▶ Play** (atau `Alt+Shift+P`). Hentikan kapan saja dengan **■ Stop** atau Esc.
 4. Simpan di **Profiles** agar bisa dipakai lagi.
 
-## Biarkan AI menulis rekaman
+## Biarkan AI menulis rekaman (beta)
 
-Popup → **AI** → **Copy AI instructions**, tempel ke AI mana pun lalu jelaskan tugasnya. Simpan jawabannya sebagai file .json dan impor di **Profiles**. Developer juga bisa menghubungkan server MCP: lihat [README bahasa Inggris](../../README.md#-let-an-ai-write-a-recording).
+Popup → **AI** → **Copy AI instructions**, tempel ke AI mana pun lalu jelaskan tugasnya. Simpan jawabannya sebagai file .json dan impor di **Profiles**. Developer juga bisa menghubungkan server MCP: lihat [README bahasa Inggris](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Privasi
 

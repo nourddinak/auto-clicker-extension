@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-20)
+
+- The AI features (copyable instructions and the MCP server) are now labelled beta.
+- The on-page bar can be dragged anywhere; its spot is remembered on every site. Double-click it to put it back.
+
 ## 1.0.0 (2026-12-20)
 
 First public release.

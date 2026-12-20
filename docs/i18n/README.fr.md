@@ -24,7 +24,7 @@ Enregistrez ce que vous faites dans le navigateur et rejouez-le : clics, saisie,
 - Barre sur la page avec un bouton Stop, plus les raccourcis `Alt+Shift+R` et `Alt+Shift+P`.
 - Boucles (N fois ou à l’infini), vitesse, intervalle fixe, délais aléatoires « humains », compte à rebours, limite de temps.
 - Éditeur d’étapes, profils nommés, export / import de fichiers .json.
-- N’importe quelle IA peut écrire un enregistrement pour vous, et un serveur MCP permet aux applis d’IA de créer le fichier elles-mêmes.
+- **Beta** · N’importe quelle IA peut écrire un enregistrement pour vous, et un serveur MCP permet aux applis d’IA de créer le fichier elles-mêmes.
 - Privé : pas de compte, pas de pistage, aucune requête réseau, aucun mot de passe enregistré.
 - S’ouvre dans le panneau latéral et continue de rejouer dans les onglets en arrière-plan et les fenêtres réduites.
 
@@ -42,9 +42,9 @@ Enregistrez ce que vous faites dans le navigateur et rejouez-le : clics, saisie,
 3. Appuyez sur **▶ Play** (ou `Alt+Shift+P`). Arrêtez à tout moment avec **■ Stop** ou Échap.
 4. Enregistrez-le dans **Profiles** pour le garder.
 
-## Laissez une IA écrire l’enregistrement
+## Laissez une IA écrire l’enregistrement (beta)
 
-Popup → **AI** → **Copy AI instructions**, collez-les dans n’importe quelle IA et décrivez la tâche. Enregistrez sa réponse dans un fichier .json et importez-le dans **Profiles**. Les développeurs peuvent aussi brancher le serveur MCP : voir le [README en anglais](../../README.md#-let-an-ai-write-a-recording).
+Popup → **AI** → **Copy AI instructions**, collez-les dans n’importe quelle IA et décrivez la tâche. Enregistrez sa réponse dans un fichier .json et importez-le dans **Profiles**. Les développeurs peuvent aussi brancher le serveur MCP : voir le [README en anglais](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Confidentialité
 

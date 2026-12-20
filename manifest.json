@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Click Recorder – Auto Clicker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Record clicks, typing and page changes with timing and play them back. Profiles, hotkeys, loops, AI-written recordings.",
   "author": "nourddinak",
   "homepage_url": "https://github.com/nourddinak/auto-clicker-extension",

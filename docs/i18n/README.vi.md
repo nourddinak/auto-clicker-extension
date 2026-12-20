@@ -24,7 +24,7 @@ Ghi lại những gì bạn làm trên trình duyệt rồi phát lại: nhấp 
 - Thanh trên trang có nút Dừng, cùng phím tắt `Alt+Shift+R` và `Alt+Shift+P`.
 - Lặp lại (N lần hoặc vô hạn), tốc độ, khoảng cách cố định, thời gian ngẫu nhiên giống người, đếm ngược, giới hạn thời gian.
 - Trình sửa bước, hồ sơ có tên, xuất / nhập tệp .json.
-- AI nào cũng có thể viết bản ghi cho bạn, và máy chủ MCP cho phép ứng dụng AI tự tạo tệp.
+- **Beta** · AI nào cũng có thể viết bản ghi cho bạn, và máy chủ MCP cho phép ứng dụng AI tự tạo tệp.
 - Riêng tư: không tài khoản, không theo dõi, không gửi dữ liệu qua mạng, không bao giờ ghi mật khẩu.
 - Mở được trong bảng điều khiển bên, và vẫn phát tiếp trong thẻ chạy nền hoặc cửa sổ thu nhỏ.
 
@@ -42,9 +42,9 @@ Ghi lại những gì bạn làm trên trình duyệt rồi phát lại: nhấp 
 3. Nhấn **▶ Play** (hoặc `Alt+Shift+P`). Dừng bất cứ lúc nào bằng **■ Stop** hoặc Esc.
 4. Lưu vào **Profiles** để dùng lại.
 
-## Để AI viết bản ghi
+## Để AI viết bản ghi (beta)
 
-Cửa sổ → **AI** → **Copy AI instructions**, dán vào bất kỳ AI nào và mô tả việc cần làm. Lưu câu trả lời thành tệp .json rồi nhập vào **Profiles**. Lập trình viên có thể kết nối máy chủ MCP: xem [README tiếng Anh](../../README.md#-let-an-ai-write-a-recording).
+Cửa sổ → **AI** → **Copy AI instructions**, dán vào bất kỳ AI nào và mô tả việc cần làm. Lưu câu trả lời thành tệp .json rồi nhập vào **Profiles**. Lập trình viên có thể kết nối máy chủ MCP: xem [README tiếng Anh](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Quyền riêng tư
 

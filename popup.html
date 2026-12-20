@@ -45,6 +45,7 @@
   nav button:hover { color: var(--text); }
   nav button.on { background: var(--card2); color: var(--text); box-shadow: 0 1px 3px #0005; }
   nav button:focus-visible { outline: 1px solid var(--blue); outline-offset: -1px; }
+  .beta { font-size: 9px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: #c9a8ff; background: #8e4ec633; border: 1px solid #8e4ec666; border-radius: 99px; padding: 0 5px; margin-left: 3px; vertical-align: 1px; }
   nav .count { font-size: 10px; background: var(--line); border-radius: 99px; padding: 0 5px; margin-left: 2px; }
 
   section { display: none; padding: 10px 14px 0; }
@@ -101,7 +102,7 @@
   <nav role="tablist">
     <button data-tab="steps" class="on">Steps <span class="count" id="stepCount">0</span></button>
     <button data-tab="profiles">Profiles</button>
-    <button data-tab="ai">AI</button>
+    <button data-tab="ai">AI <span class="beta">Beta</span></button>
   </nav>
 
   <section id="tab-steps" class="on">
@@ -126,7 +127,8 @@
 
   <section id="tab-ai">
     <div class="card ai">
-      <p><b>Have an AI write a recording for you.</b></p>
+      <p><b>Have an AI write a recording for you.</b> <span class="beta">Beta</span></p>
+      <p class="mute" style="font-size:11px">New and still improving: an AI can't see the page, so check its steps before you press Play.</p>
       <ol>
         <li>Copy the instructions and paste them to any AI, then say what to do, e.g. <i>“go to my chats, click More, Delete, confirm”</i>.</li>
         <li>Save its answer as a <b>.json</b> file.</li>

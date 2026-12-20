@@ -24,7 +24,7 @@ Rekodi unachofanya kwenye kivinjari na ukicheze tena: kubofya, kuandika, menyu, 
 - Upau kwenye ukurasa wenye kitufe cha Simamisha, pamoja na njia za mkato `Alt+Shift+R` na `Alt+Shift+P`.
 - Kurudia (mara N au bila kikomo), kasi, muda maalum kati ya hatua, muda wa nasibu kama binadamu, kuhesabu kurudi nyuma, kikomo cha muda.
 - Kihariri cha hatua, wasifu wenye majina, na kuhamisha / kuleta faili za .json.
-- AI yoyote inaweza kukuandikia rekodi, na seva ya MCP huruhusu programu za AI kuunda faili zenyewe.
+- **Beta** · AI yoyote inaweza kukuandikia rekodi, na seva ya MCP huruhusu programu za AI kuunda faili zenyewe.
 - Faragha: hakuna akaunti, hakuna ufuatiliaji, hakuna maombi ya mtandao, na nywila hazirekodiwi kamwe.
 - Hufunguka kwenye paneli ya pembeni, na huendelea kucheza kwenye vichupo vya nyuma na madirisha yaliyopunguzwa.
 
@@ -42,9 +42,9 @@ Rekodi unachofanya kwenye kivinjari na ukicheze tena: kubofya, kuandika, menyu, 
 3. Bonyeza **▶ Play** (au `Alt+Shift+P`). Simamisha wakati wowote kwa **■ Stop** au Esc.
 4. Ihifadhi kwenye **Profiles** ili uitumie baadaye.
 
-## Acha AI iandike rekodi
+## Acha AI iandike rekodi (beta)
 
-Dirisha → **AI** → **Copy AI instructions**, zibandike kwenye AI yoyote na ueleze kazi. Hifadhi jibu kama faili ya .json na uilete kwenye **Profiles**. Wasanidi programu wanaweza kuunganisha seva ya MCP: tazama [README ya Kiingereza](../../README.md#-let-an-ai-write-a-recording).
+Dirisha → **AI** → **Copy AI instructions**, zibandike kwenye AI yoyote na ueleze kazi. Hifadhi jibu kama faili ya .json na uilete kwenye **Profiles**. Wasanidi programu wanaweza kuunganisha seva ya MCP: tazama [README ya Kiingereza](../../README.md#-let-an-ai-write-a-recording-beta).
 
 ## Faragha
 

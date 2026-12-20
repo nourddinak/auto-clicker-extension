@@ -24,7 +24,7 @@
 - 頁面上的狀態列附有停止按鈕，也可以使用快捷鍵 `Alt+Shift+R` 和 `Alt+Shift+P`。
 - 循環（指定次數或無限）、速度、固定間隔、隨機「擬人」時間、倒數計時、時間限制。
 - 步驟編輯器、具名設定檔，以及 .json 檔案匯入 / 匯出。
-- 任何 AI 都能幫你撰寫錄製內容，MCP 伺服器還能讓 AI 應用程式直接產生檔案。
+- **Beta** · 任何 AI 都能幫你撰寫錄製內容，MCP 伺服器還能讓 AI 應用程式直接產生檔案。
 - 隱私：不需帳號、不追蹤、不發出任何網路請求，從不記錄密碼。
 - 可在側邊欄中開啟，並能在背景分頁和最小化的視窗中繼續重播。
 
@@ -42,9 +42,9 @@
 3. 按 **▶ Play**（或 `Alt+Shift+P`）。隨時可用 **■ Stop** 或 Esc 停止。
 4. 在 **Profiles** 中儲存以便日後使用。
 
-## 讓 AI 撰寫錄製內容
+## 讓 AI 撰寫錄製內容 (beta)
 
-彈出視窗 → **AI** → **Copy AI instructions**，貼給任何 AI 並描述任務。將它的回答存成 .json 檔案，再到 **Profiles** 匯入。開發者也可以連接 MCP 伺服器：請見[英文 README](../../README.md#-let-an-ai-write-a-recording)。
+彈出視窗 → **AI** → **Copy AI instructions**，貼給任何 AI 並描述任務。將它的回答存成 .json 檔案，再到 **Profiles** 匯入。開發者也可以連接 MCP 伺服器：請見[英文 README](../../README.md#-let-an-ai-write-a-recording-beta)。
 
 ## 隱私
 

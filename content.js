@@ -45,6 +45,9 @@ function ui() {
       padding: 7px 7px 7px 14px; border-radius: 999px; background: #18181ef2; color: #fff; font: 600 13px/1.2 system-ui, sans-serif;
       box-shadow: 0 6px 24px #0008; border: 1px solid #ffffff1f; white-space: nowrap; }
     .bar:not(.rec):not(.play) { padding-right: 14px; }
+    .bar { cursor: grab; user-select: none; touch-action: none; }
+    .bar.dragging { cursor: grabbing; }
+    .grip { color: #ffffff59; font-size: 14px; letter-spacing: -2px; margin: 0 -2px 0 -6px; }
     .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c, #8e8e9c); flex: none; }
     .rec .dot { animation: pulse 1.2s ease-in-out infinite; }
     @keyframes pulse { 50% { opacity: .3; } }
@@ -52,11 +55,48 @@ function ui() {
     button:hover { filter: brightness(1.15); }
     button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
     button[hidden] { display: none; }
-  </style><div class="bar" role="status"><span class="dot"></span><span class="label"></span><button type="button">■ Stop</button></div>`;
+  </style><div class="bar" role="status" title="Drag to move · double-click to put back"><span class="grip" aria-hidden="true">⋮⋮</span><span class="dot"></span><span class="label"></span><button type="button">■ Stop</button></div>`;
   bar = shadow.querySelector('.bar');
   label = shadow.querySelector('.label');
   stopBtn = shadow.querySelector('button');
   stopBtn.addEventListener('click', stopAll);
+  // Drag anywhere on the bar except the Stop button; the spot is remembered for every site
+  bar.addEventListener('pointerdown', e => {
+    if (e.button !== 0 || e.target === stopBtn) return;
+    e.preventDefault();
+    const r = bar.getBoundingClientRect(), dx = e.clientX - r.left, dy = e.clientY - r.top;
+    bar.setPointerCapture(e.pointerId);
+    bar.classList.add('dragging');
+    const move = ev => { barPos = { x: ev.clientX - dx, y: ev.clientY - dy }; place(); };
+    const end = () => {
+      bar.removeEventListener('pointermove', move);
+      bar.removeEventListener('pointerup', end);
+      bar.removeEventListener('pointercancel', end);
+      bar.classList.remove('dragging');
+      if (barPos) store.set({ barPos: barPos = { x: parseFloat(bar.style.left), y: parseFloat(bar.style.top) } });
+    };
+    bar.addEventListener('pointermove', move);
+    bar.addEventListener('pointerup', end);
+    bar.addEventListener('pointercancel', end);
+  });
+  bar.addEventListener('dblclick', e => {
+    if (e.target === stopBtn) return;
+    barPos = null;
+    place();
+    store.remove('barPos');
+  });
+  store.get('barPos').then(d => { barPos = d.barPos || null; place(); });
+  addEventListener('resize', place);
+}
+// Where the user dragged the bar ({ x, y } from the top-left), or null for bottom centre
+let barPos = null;
+function place() {
+  if (!bar) return;
+  if (!barPos) return Object.assign(bar.style, { left: '', top: '', bottom: '', transform: '' });
+  // Keep it on screen, also when the window got smaller or the text got longer
+  const x = Math.max(4, Math.min(barPos.x, innerWidth - bar.offsetWidth - 4));
+  const y = Math.max(4, Math.min(barPos.y, innerHeight - bar.offsetHeight - 4));
+  Object.assign(bar.style, { left: x + 'px', top: y + 'px', bottom: 'auto', transform: 'none' });
 }
 const ours = e => host && e.composedPath().includes(host); // clicks on our own bar are never recorded
 
@@ -70,6 +110,7 @@ function show(msg, mode) {
   stopBtn.hidden = !mode;
   stopBtn.textContent = mode === 'rec' ? '■ Stop recording' : '■ Stop';
   if (!host.isConnected) root.append(host);
+  place();
 }
 const flash = msg => { show(msg); setTimeout(() => { if (label.textContent === msg && stopBtn.hidden) show(''); }, 2000); };
 const ask = m => chrome.runtime.sendMessage(m).catch(() => null);

@@ -15,7 +15,7 @@ const tools = [
   },
   {
     name: 'create_recording',
-    description: 'Write a Click Recorder recording (e.g. "go to a site, click More, click Delete, confirm") to a .json file the user imports in the extension (Profiles → Import) and plays.',
+    description: '(Beta) Write a Click Recorder recording (e.g. "go to a site, click More, click Delete, confirm") to a .json file the user imports in the extension (Profiles → Import) and plays.',
     inputSchema: {
       type: 'object',
       required: ['name', 'steps'],
@@ -69,7 +69,7 @@ readline.createInterface({ input: process.stdin }).on('line', line => {
   const { id, method, params } = msg;
   if (id === undefined) return; // notifications need no answer
   const ok = result => send({ jsonrpc: '2.0', id, result });
-  if (method === 'initialize') return ok({ protocolVersion: params?.protocolVersion || '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'click-recorder', version: '1.0.0' } });
+  if (method === 'initialize') return ok({ protocolVersion: params?.protocolVersion || '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'click-recorder', version: '1.0.1' } });
   if (method === 'ping') return ok({});
   if (method === 'tools/list') return ok({ tools });
   if (method === 'tools/call') {
